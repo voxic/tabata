@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <title>Tabata Timer</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Tabata Timer</h1>
+        </header>
+
+        <div class="timer-display">
+            <div class="time-circle">
+                <svg class="progress-ring" width="280" height="280">
+                    <circle class="progress-ring-circle" cx="140" cy="140" r="130"></circle>
+                </svg>
+                <div class="time-content">
+                    <div class="time" id="time">00:00</div>
+                    <div class="phase" id="phase">Ready</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="round-info">
+            <div class="round-display">
+                <span class="round-label">Round</span>
+                <span class="round-number" id="currentRound">0</span>
+                <span class="round-separator">/</span>
+                <span class="round-number" id="totalRounds">8</span>
+            </div>
+        </div>
+
+        <div class="controls">
+            <button class="btn btn-primary" id="startBtn">Start</button>
+            <button class="btn btn-secondary" id="pauseBtn" style="display: none;">Pause</button>
+            <button class="btn btn-secondary" id="resetBtn">Reset</button>
+        </div>
+
+        <div class="settings">
+            <h2>Settings</h2>
+            <div class="setting-group">
+                <label for="workTime">Work Time (seconds)</label>
+                <input type="number" id="workTime" min="1" max="300" value="20">
+            </div>
+            <div class="setting-group">
+                <label for="restTime">Rest Time (seconds)</label>
+                <input type="number" id="restTime" min="1" max="300" value="10">
+            </div>
+            <div class="setting-group">
+                <label for="rounds">Number of Rounds</label>
+                <input type="number" id="rounds" min="1" max="20" value="8">
+            </div>
+            <div class="setting-group">
+                <label for="soundEnabled">
+                    <input type="checkbox" id="soundEnabled" checked>
+                    Sound Alerts
+                </label>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
+

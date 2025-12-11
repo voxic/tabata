@@ -1,0 +1,10 @@
+version: '3.8'
+
+services:
+  tabata:
+    build: .
+    container_name: tabata-timer
+    ports:
+      - "8080:80"
+    restart: unless-stopped
+
